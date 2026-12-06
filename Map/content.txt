@@ -1,0 +1,28 @@
+# Map content for exm673
+
+# Rooms
+ROOM;R0;hub;The central entry hub.
+ROOM;R1;corridor;A dimly lit maintenance corridor.
+ROOM;R2;storage;A cluttered supply closet.
+ROOM;R3;Security-Room;Secure facility.
+ROOM;R4;Command-Deck;Control area.
+ROOM;R5;Escape-Pod;Exit area.
+
+# Keys for locked rooms (matching slot names from layout.txt)
+ITEM;keycard;keycard;Keycard required for R3.;You slide the keycard and it opens the door.
+ITEM;passcode;passcode;Passcode required for R5.;The door chimes and unlocks.
+
+# Regular item in R2's slot named 'flashlight'
+ITEM;flashlight;flashlight;A sturdy battery-powered flashlight.;You turn the flashlight on.
+
+# NPC in R4's npc slot
+NPC;R4;Commander;Try and escape as fast as you can.
+
+# Simulation Machines
+MACHINE;R0;CONSUMER;lifesupport;Circulates breathable air.;ON;oxygen;1
+MACHINE;R3;PRODUCER;generator;Generates station power.;OFF;power;3
+MACHINE;R4;CONVERTER;scrubber;Converts power into fresh oxygen.;OFF;power;2;oxygen;3
+
+# Starting Resources
+RESOURCE;oxygen;15
+RESOURCE;power;0
